@@ -1,0 +1,76 @@
+/* General Styles */
+body {
+    background: url('signin.jpg') no-repeat center center fixed;
+    background-size: 100% 100%; 
+    /*background: linear-gradient(to right, #98e6e3, #417be1);*/
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    padding-bottom: 50px; 
+}
+
+.signin-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.signin-container h2 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.signin-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.signin-container input {
+    width: 90%; /* Ensures proper width */
+    padding: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 8px;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+    outline: none;
+    transition: 0.3s ease-in-out;
+    margin: 5px auto; /* Center the inputs */
+    display: block;
+}
+
+.signin-container input:focus {
+    border-color: #f1c40f;
+    box-shadow: 0 0 8px rgba(241, 196, 15, 0.6);
+}
+
+.signin-container button {
+    width: 95%;
+    padding: 14px;
+    background: #f1c40f;
+    color: #333;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    margin: 10px auto;
+    display: block;
+}
+
+.signin-container button:hover {
+    background: #e1b70f;
+    transform: scale(1.05);
+}
+
+.g_id_signin {
+    margin-top: 20px;
+}
